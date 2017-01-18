@@ -14,7 +14,7 @@ La primera versión utiliza tres grandes tecnologias para proporcionar el servic
 
 Como se ve en la imagen de la arquitectura, la aplicación se divide en cuatro grandes bloques. Cada bloque tiene una funcionalidad única y que esta descrita en diversas hojas de esta wiki, busca y encontraras. Los bloques están orientados a la mejora funcional, es decir, cuando se realicen cambios y mejoras. Estas deberán afectar lo menos posibles a la aplicación. Los diferentes bloques son los siguientes:
 
-1. Execution Enviroment layer: Capa que realiza la ejecución de los diversos proyectos de diferente indole en diferentes sistemas operativos.
+1. [Execution Enviroment layer](https://github.com/RaulGF92/UniApi/wiki/Entorno-de-ejecuci%C3%B3n): Capa que realiza la ejecución de los diversos proyectos de diferente indole en diferentes sistemas operativos.
 2. Bussiness layer: Capa que realiza el tratado de datos y genera ordenes por medio de los usuarios o por eventos autónomos.
 3. REST layer: Capa que realiza la comunicación entre diversas aplicaciones web o aplicaciones que utilicen el protocolo web.
 4. Servidor web: Capa que gestiona una aplicación web, orientada a la manipulación de este repositorio de información.
